@@ -1,0 +1,9 @@
+pycache/
+.ipynb_checkpoints/
+.git/
+.gitignore
+.env
+venv/
+conda/
+*.pyc
+notebooks/
